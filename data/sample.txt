@@ -1,0 +1,6 @@
+# RAG Assistant Project
+This is a sample document for the RAG Assistant.
+The assistant uses Gemini 1.5 Flash for answering questions.
+It uses FAISS as a vector database to store document embeddings.
+Embeddings are generated using Google's models/embedding-001.
+The ingestion process reads PDF and TXT files from the data/ folder.

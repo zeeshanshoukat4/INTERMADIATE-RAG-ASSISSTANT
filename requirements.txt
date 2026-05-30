@@ -1,0 +1,6 @@
+google-generativeai
+langchain
+faiss-cpu
+pypdf
+python-dotenv
+langchain-google-genai
